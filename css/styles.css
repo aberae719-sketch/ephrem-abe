@@ -1,0 +1,150 @@
+body{
+    background-color:gainsboro ;
+    color: #40514e;
+    text-align: center;
+    font-family: "Merriweather", serif;
+    font-size: 1rem;
+}
+img{
+    clip-path: circle();
+}
+h1{
+    margin: 50px auto opx auto;
+ font-family:"Sacramento", cursive;
+  font-size: 5.625rem;
+  color:#66bfbf ;
+} 
+h2{
+font-family: "montserrat",serif;
+font-size: 3rem;
+color: #66bfbf;
+font-weight: normal;
+}
+h3{
+font-family:"montserrat",serif;
+font-size: 1.5rem;
+color: #11999e;
+font-weight: normal;
+} 
+h6{
+   font-family:"Sacramento", cursive; 
+   font-size: 1rem;
+   color: black;
+}
+ hr{
+   border: dotted #eaf6f6 6px;
+   width: 3%;
+   border-bottom: none;
+   margin: 100px auto;
+   }
+   a{
+    color: #11999E;
+    font-family:"montserrat",serif;
+    margin: 10px 5px;
+    text-decoration: none;
+   }
+   a:hover{
+    color: #eaf6f6;
+   }
+
+.top{
+    background-color: #eeeee1;
+    position: relative;
+    padding: 100px;
+}
+.skills-row{
+    width: 50%;
+    margin: 100px auto;
+    text-align: left;
+    line-height: 1;
+}
+.Contact-Me{
+    width: 40%;
+    margin: 40px auto 50px;
+}
+.copy{
+    color: #eaf6f6;
+    font-size: 0.75rem;
+    padding: 20px 0px;
+}
+
+.middle{
+    margin:100px auto;
+    background-color: gainsboro;
+}
+.bottom{
+    background-color: #66bfbf;
+    margin-top: 100px;
+    padding: 50px 0px 20px;
+    img{ 
+        clip-path: circle();
+        width: 30px;
+        height: 30px;
+    }
+}
+.aa{ 
+width: 25%;
+float: left;
+margin-right: 30px;
+}
+.bb{
+width: 25%;
+float: right;
+margin-left: 30px;
+}
+.cc{
+width: 25%;
+float: left;
+margin-left: 30px;
+}
+.dd{
+    position: relative;
+    width: 25%;
+}
+.ee{
+    position: relative;
+     right: 80px;
+     width: 35%;
+     bottom: 250px;
+}
+.ff{
+    position: relative;
+    left: 300px;
+    width: 30%;
+    bottom: 250px;
+}
+.ii{
+    position: relative;
+    top: 10px;
+    width: 30%;
+    right: 370px;
+}
+.gg{
+    width: 20%;
+}
+.btn {
+  background: #11CDD4;
+  background-image: -webkit-linear-gradient(top, #11CDD4, #11999E);
+  background-image: -moz-linear-gradient(top, #11CDD4, #11999E);
+  background-image: -ms-linear-gradient(top, #11CDD4, #11999E);
+  background-image: -o-linear-gradient(top, #11CDD4, #11999E);
+  background-image: linear-gradient(to bottom, #11CDD4, #11999E);
+  -webkit-border-radius: 8;
+  -moz-border-radius: 8;
+  border-radius: 8px;
+  font-family:"montserrat",serif;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 17px 20px 10px 20px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #30E3CB;
+  background-image: -webkit-linear-gradient(top, #30E3CB, #2BC4AD);
+  background-image: -moz-linear-gradient(top, #30E3CB, #2BC4AD);
+  background-image: -ms-linear-gradient(top, #30E3CB, #2BC4AD);
+  background-image: -o-linear-gradient(top, #30E3CB, #2BC4AD);
+  background-image: linear-gradient(to bottom, #30E3CB, #2BC4AD);
+  text-decoration: none;
+}
